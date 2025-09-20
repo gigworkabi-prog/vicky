@@ -1,0 +1,58 @@
+Project Title: Disaster Management and Resolution App
+Project Goal:
+Indha app-oda main purpose, disaster-a report, coordinate, and resolve pannurathu. Idhu illiterate people-kum use panna easy-a irukkanum.
+App Prototype - Step-by-Step Flow
+1. App Launch & User Authentication
+Login Page:
+App open aana, two separate options irukkanum: one for "Public" and one for "Government Officials".
+Public User Login/Registration:
+Step 1: Users can register or login using their Phone Number and an OTP.
+Step 2: After OTP verification, app will ask for mandatory permissions: Notifications, Location, and Camera/Images.
+Step 3: Once permissions are granted, user is taken to the Main App Page.
+Government Official Login/Registration:
+Step 1: Idhu more secured login. Officials must register with their Name, Official ID Card Number, Email, Gender, Date of Birth, State, District, and City/Town.
+Step 2: Phone number-ku OTP varum.
+Step 3: After OTP verification, permissions for Notifications, Location, and Camera/Images must be granted.
+Step 4: Official is taken to a separate dashboard with officer-specific features.
+2. Public User Main Page & Features
+Main Dashboard:
+The main screen should have big, clear icons for easy navigation.
+"Submit Emergency": The main reporting button.
+"Live Map": To view all reported issues in the area.
+"My Reports": To track the status of issues they've submitted.
+Reporting an Emergency:
+User clicks "Submit Emergency".
+Camera/Mic opens: User can take a photo or record a voice message to describe the problem.
+Automatic Location: App will automatically get the user's GPS coordinates.
+Submit Button: User clicks "Submit." The app sends the photo/voice message and location to the backend.
+3. Backend Processing (The "AI Brain")
+AI Recognition:
+Image/Voice-to-Text: Backend will use AI models (like Google Vision API) to analyze the image and a speech-to-text API for the voice message.
+Problem Identification & Routing:
+Based on the AI analysis, the problem is categorized (e.g., "Fallen Tree," "Broken Road," "Power Line Issue").
+The report is automatically routed to the specific department head (e.g., Public Works Department for a fallen tree).
+Language Translation:
+If the voice message is in Tamil, it's translated to a clear, grammatically correct English sentence for the official's report.
+Escalation Logic:
+A timer starts after the report is sent.
+If the issue is not marked as resolved within 2-3 days, an automated email is sent to the District Collector's office as a notification.
+4. Government Official Dashboard & Resolution Flow
+Dashboard View:
+Officials see a list of "Pending Reports" assigned to their department.
+A live map shows the exact locations of all pending issues.
+Resolving an Issue:
+When an official views a report, they can see the photo/voice message and its precise location.
+After fixing the problem, they will use the app's special "GPS Camera."
+The camera will capture a new photo with its live GPS coordinates embedded.
+The app then compares the new location to the original report location.
+If the new photo is taken within a 5-10 meter radius of the original report, the app auto-verifies the issue as "Resolved."
+Confirmation & Notifications:
+Once verified, the report is marked as complete.
+The original citizen who reported the issue gets a "Problem Solved" notification.
+5. Tools and Technology Suggestions
+Frontend: Flutter or React Native
+Backend: Python (Flask/Django)
+Database: MongoDB (for flexibility)
+AI & APIs: Google Cloud Vision/Rekognition, Google Cloud Speech-to-Text, Google Translate API, Google Maps API.
+Hosting: AWS or Google Cloud Platform
+Indha blueprint-a vechu, neenga oru complete prototype-a build panna mudiyum. Idhu ellathaiyum serthu, unga project presentation-ku oru powerful script-a use pannalam.
